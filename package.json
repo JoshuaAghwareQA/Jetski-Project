@@ -1,0 +1,22 @@
+{
+  "name": "jetski",
+  "version": "1.0.0",
+  "description": "Cypress end-to-end automation tests for the Jetski Admin application.",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser chrome",
+    "test": "cypress run --browser chrome"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "jetski"
+  ],
+  "author": "Aghware Eguono Joshua",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.18.0"
+  }
+}
